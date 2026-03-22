@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
-    <style name="Theme.SiMoto" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.SiMoto" parent="android:Theme.Material.Light.NoActionBar" >
+        <item name="android:windowBackground">#FFFFFF</item>
+    </style>
+    <style name="Theme.SplashScreenTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/si_moto_logo_splash</item>
+    </style>
 </resources>

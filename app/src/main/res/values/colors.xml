@@ -1,10 +1,47 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#FF6200EE</color>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary — Ember Orange -->
+    <color name="primary">#FFE8722A</color>
+    <color name="primary_light">#FFF8A86A</color>
+    <color name="primary_dark">#FFC45E1A</color>
+    <color name="primary_container">#FFFEF0E7</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="on_primary_dark">#FF8A3E0A</color>
+
+    <!-- Secondary — Steel Blue -->
+    <color name="secondary">#FF2278A8</color>
+    <color name="secondary_light">#FF5A9EC8</color>
+    <color name="secondary_dark">#FF1A5C8A</color>
+    <color name="secondary_container">#FFEAF2F8</color>
+    <color name="on_secondary">#FFFFFFFF</color>
+    <color name="on_secondary_dark">#FF0E3A5C</color>
+
+    <!-- Accent — Sage Green -->
+    <color name="accent_success">#FF2E9E60</color>
+    <color name="accent_success_light">#FF7DCCA0</color>
+    <color name="accent_success_container">#FFF0FAF4</color>
+    <color name="on_accent_success">#FFFFFFFF</color>
+
+    <!-- Semantic -->
+    <color name="semantic_error">#FFE24B4A</color>
+    <color name="semantic_warning">#FFEF9F27</color>
+    <color name="semantic_success">#FF2E9E60</color>
+    <color name="semantic_info">#FF2278A8</color>
+
+    <!-- Background and Surface -->
+    <color name="background_page">#FFFAFAF8</color>
+    <color name="background_surface">#FFF0EFEB</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FF3A3835</color>
+    <color name="text_secondary">#FF888580</color>
+    <color name="text_disabled">#FFC8C6BE</color>
+    <color name="text_on_dark">#FFF0EFEB</color>
+
+    <!-- Border and Divider -->
+    <color name="border_default">#FFC8C6BE</color>
+    <color name="border_subtle">#FFE8E6DE</color>
 </resources>

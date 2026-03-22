@@ -16,12 +16,14 @@ import com.kgjr.simoto.ui.theme.SiMotoTheme
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        val destination: String = intent.getStringExtra("destination").toString()
+
         enableEdgeToEdge()
         setContent {
             SiMotoTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Greeting(
-                        name = "Android",
+                        name = destination,
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
@@ -33,7 +35,7 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun Greeting(name: String, modifier: Modifier = Modifier) {
     Text(
-        text = "Hello $name!",
+        text = "$name!",
         modifier = modifier
     )
 }
